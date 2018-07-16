@@ -7,7 +7,7 @@
 Summary:       The modern build of lodash’s _.keys as a module
 Name:          %{?scl_prefix}nodejs-%{npm_name}
 Version:       3.1.2
-Release:       4%{?dist}
+Release:       5%{?dist}
 License:       MIT
 URL:           https://github.com/lodash/lodash
 Source0:       http://registry.npmjs.org/%{npm_name}/-/%{npm_name}-%{version}.tgz
@@ -36,6 +36,9 @@ cp -pr index.js package.json %{buildroot}%{nodejs_sitelib}/%{npm_name}
 %{nodejs_sitelib}/%{npm_name}
 
 %changelog
+* Mon May 28 2018 Zuzana Svetlikova <zsvetlik@redhat.com> - 3.1.2-5
+- Resolves: RHBZ#1543198, rebuild for multiarch
+
 * Tue Feb 16 2016 Zuzana Svetlikova <zsvetlik@redhat.com> - 3.1.2-4
 - Use macro in -runtime dependency
 
